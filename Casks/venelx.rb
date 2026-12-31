@@ -1,17 +1,18 @@
 cask "venelx" do
-  version "0.1.16"
-  sha256 "8ba59e7fdf051857e5c7f413baf12f15b179dd62aaaed0e365dd0161e5faf4d0"
+  version "0.2.0-beta.32"
+  sha256 "19fed1fb3ccf472e57183dcf7ce45bbea672f577ef747fd756eecc4a87cada1a"
 
   url "https://github.com/VenelX/homebrew-tap/releases/download/v#{version}/VenelX-Studio-#{version}.dmg"
   name "VenelX Studio"
-  desc "Turns your computer into a team's mobile release machine"
-  homepage "https://studio.venelx.com/"
+  desc "Build, test and release iOS and Android apps from your own computer"
+  homepage "https://www.venelx.com/"
 
   livecheck do
-    url :url
-    strategy :github_latest
+    url "https://studio.venelx.com/appcast.xml"
+    strategy :sparkle, &:short_version
   end
 
+  auto_updates true
   depends_on macos: :sequoia
 
   app "VenelX Studio.app"
@@ -32,9 +33,4 @@ cask "venelx" do
     "~/Library/HTTPStorages/com.venelx.studio",
     "~/Library/Preferences/com.venelx.studio.plist",
   ]
-
-  caveats <<~EOS
-    VenelX Studio beta builds aren't notarized by Apple yet. The first time you open it, macOS says it
-    can't check the app: open System Settings › Privacy & Security and click "Open Anyway".
-  EOS
 end

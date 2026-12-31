@@ -1,14 +1,20 @@
-# VenelX Studio for Mac
+# VenelX Studio
 
-Downloads and the Homebrew cask for [VenelX Studio](https://studio.venelx.com), the Mac app that turns your Mac into
-your team's mobile release machine. The app's source isn't here; this repository only holds releases.
+Build, test and release iOS and Android apps from your own computer. This repository holds the downloads for Mac,
+Windows and Linux, and the Homebrew cask. The app's source isn't here.
+
+- Builds on a GitHub push, a pull request, every night, or when you or your AI tool ask for one
+- Test links for phones, then TestFlight, the App Store and Google Play
+- Code, builds and store keys stay on your computer
+
+[Website](https://www.venelx.com) · [Docs](https://docs.venelx.com) · [Pricing](https://www.venelx.com/pricing): free for 14 days, no card
 
 ## Install
 
-**Download:** [VenelX-Studio.dmg](https://github.com/VenelX/homebrew-tap/releases/latest/download/VenelX-Studio.dmg)
-(newest release), open it and drag VenelX Studio to Applications.
+**Download:** choose Mac, Windows or Linux on [venelx.com/download](https://www.venelx.com/download), or take a file from
+[Releases](https://github.com/VenelX/homebrew-tap/releases).
 
-**Homebrew:**
+**Homebrew (Mac):**
 
 ```bash
 brew tap venelx/tap
@@ -22,15 +28,14 @@ Homebrew asks you to trust a tap before it installs anything from it (`brew trus
 Update with `brew upgrade --cask venelx`; remove with `brew uninstall --cask venelx` (add `--zap` to also delete
 its settings and data).
 
-Needs macOS 15 or later, on Apple silicon or Intel.
+The Mac app needs macOS 15 or later, on Apple silicon or Intel. iPhone builds need a Mac; Android builds work on all three.
 
 ### First open
 
-Beta builds aren't notarized by Apple yet. The first time you open VenelX Studio, macOS says it can't check the app.
-Open **System Settings › Privacy & Security**, scroll to the message about VenelX Studio and click **Open Anyway**.
-You only do this once per install.
+The Mac app is signed and notarized by Apple, so it opens normally. The Windows app isn't Authenticode-signed yet, so
+SmartScreen asks once: **More info**, then **Run anyway**.
 
 ## Releases
 
-Each release has `VenelX-Studio-<version>.dmg` (the cask downloads this one) and `VenelX-Studio.dmg` (the same file,
-so the link above always gets the newest). Check a download against the SHA-256 in the release notes.
+VenelX Studio is in beta, so releases are marked as pre-releases. Each one lists its files with a `SHA256SUMS` file to
+check a download against, signed with the [VenelX release key](https://www.venelx.com/venelx-release-key.asc).
