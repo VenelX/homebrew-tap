@@ -1,6 +1,6 @@
 cask "venelx" do
-  version "0.2.0-beta.38"
-  sha256 "d66a8561cb5068c8688f53b6b28123749e0a03db57fffa5cfe78fc757a648bee"
+  version "0.2.0-beta.39"
+  sha256 "13843c8685c5805352780c532367f629b1f63c37611f0b8040f8b118d31b09f1"
 
   url "https://github.com/VenelX/homebrew-tap/releases/download/v#{version}/VenelX-Studio-#{version}.dmg"
   name "VenelX Studio"
